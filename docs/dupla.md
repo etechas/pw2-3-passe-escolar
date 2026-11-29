@@ -1,3 +1,3 @@
 # duplas
-1.
-2.
+1. Erick Alejandro
+2. Benjamin
