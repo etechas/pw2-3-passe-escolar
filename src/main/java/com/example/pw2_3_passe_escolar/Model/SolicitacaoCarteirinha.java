@@ -1,13 +1,17 @@
 package com.example.pw2_3_passe_escolar.Model;
 
+import jakarta.persistence.*;
+import jakarta.validation.constraints.NotBlank;
+import lombok.Data;
+
 import java.time.LocalDate;
 
 @Entity
 @Table(name= "solicitacao_carteirinha")
 @Data
-public class solicitacaoCarteirinha {
+public class SolicitacaoCarteirinha {
     @Id
-    @GeneratedValue(strategy = GeneratedType.IDENTITY)
+    @GeneratedValue(strategy = GenerationType.IDENTITY)
     private Long id;
 
     @NotBlank(message = "O nome do estudante é obrigatório")
