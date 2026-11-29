@@ -1,3 +1,12 @@
+CREATE DATABASE EscolaDB;
+USE EscolaDB;
 
-
-
+CREATE TABLE solicitacao_carteirinha(
+id BIGINT IDENTITY(1,1) PRIMARY KEY,
+nome_estudante VARCHAR(50) NOT NULL,
+matricula VARCHAR(50) NOT NULL,
+linha_onibus VARCHAR(100) NOT NULL,
+data_solicitacao DATE NOT NULL,
+data_retirada_prevista DATE NOT NULL,
+status VARCHAR(30) NOT NULL
+);
